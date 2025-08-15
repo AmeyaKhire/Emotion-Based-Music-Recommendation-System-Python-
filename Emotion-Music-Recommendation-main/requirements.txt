@@ -18,7 +18,7 @@ opencv_python==4.11.0.86
 pandas==2.2.3
 pandastable==0.13.1
 Pillow==11.1.0
-protobuf==5.29.3
+protobuf==6.32.0
 pyOpenSSL==25.0.0
 pywin32==308
 railroad==0.5.0
